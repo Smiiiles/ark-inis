@@ -65,4 +65,4 @@ I found the texture tricks online years ago and don't remember the source.
 
 ## Other
 
-- `experimental/` - untested cvars from other inis (TEA OP 2025, llbranco 2026), all disabled
+- `experimental/` - untested cvars from the TEA OP ini (2025), all disabled
