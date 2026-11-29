@@ -1,6 +1,6 @@
 # ARK inis
 
-My BaseDeviceProfiles.ini files for ARK: Survival Evolved PvP. Low graphics, high fps, better visibility. Originally shared and maintained at [Pastebin](https://pastebin.com/u/xSmiles) from 2020 to 2023.
+Archive of my BaseDeviceProfiles.ini files for ARK: Survival Evolved PvP. Low graphics, high fps, better visibility. Originally shared and maintained at [Pastebin](https://pastebin.com/u/xSmiles) from 2020 to 2023.
 
 ## Install
 
