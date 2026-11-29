@@ -6,7 +6,7 @@ Archive of my BaseDeviceProfiles.ini files for ARK: Survival Evolved PvP. Low gr
 
 Back up `ARK\Engine\Config\BaseDeviceProfiles.ini`, then replace it with the `BaseDeviceProfiles.ini` from one of the folders in `BaseDeviceProfiles/`. Every option is explained inside the files.
 
-These don't work on the Microsoft Store/Game Pass version. For that, use the [Vixous INI](https://github.com/RoadRunnerOP/vixous---ini).
+Works with the Windows version of ARK: Survival Evolved on Steam or Epic, including on Linux through Proton. Not for the native Linux or Mac versions, or the Microsoft Store/Game Pass version (use the [Vixous INI](https://github.com/RoadRunnerOP/vixous---ini) for that).
 
 `ConsoleVariables.ini` got patched out in January 2023. The old versions are in `ConsoleVariables-outdated/`.
 
