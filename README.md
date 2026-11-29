@@ -61,6 +61,8 @@ Tek shield: in `PrimalEarth\TekTier`, delete `T_TekShield_Colorize_d.uasset` and
 
 Tek suit: delete everything in `PrimalEarth\Human\Female\Outfits\Tek`, and everything in `Textures` and `Colorization` under `PrimalEarth\Human\Male\Outfits\Tek`.
 
+Doing it for other items like flak (male and female), fabricated snipers, compound bows, pump shotguns, tek rifles, tek grenade launchers and so on is pretty easy. It works the same way, just with different file names.
+
 
 ## Other
 
