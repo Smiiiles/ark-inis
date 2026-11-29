@@ -66,3 +66,7 @@ Doing it for other items like flak (male and female), fabricated snipers, compou
 ## Other
 
 - `experimental/` - untested cvars from the TEA OP ini (2025), all disabled
+
+## License
+
+[CC0 1.0](LICENSE), do whatever you want with them.
