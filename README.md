@@ -49,7 +49,7 @@ Scales with texture quality, High is best.
 
 Deleting these gives dinos and the ground weird high-contrast textures, making enemies easier to spot. Close ARK first.
 
-Dinos and ground, delete all three. Ground only, delete just the first:
+Dinos and ground, delete all three. Ground only, delete just the first one:
 
 - `Engine\Content\EngineMaterials\WeightMapPlaceholderTexture.uasset`
 - `Engine\Content\EngineResources\DefaultTexture.uasset`
@@ -61,7 +61,6 @@ Tek shield: in `PrimalEarth\TekTier`, delete `T_TekShield_Colorize_d.uasset` and
 
 Tek suit: delete everything in `PrimalEarth\Human\Female\Outfits\Tek`, and everything in `Textures` and `Colorization` under `PrimalEarth\Human\Male\Outfits\Tek`.
 
-I found the texture tricks online years ago and don't remember the source.
 
 ## Other
 
