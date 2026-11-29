@@ -63,7 +63,6 @@ Tek suit: delete everything in `PrimalEarth\Human\Female\Outfits\Tek`, and every
 
 Doing it for other items like flak (male and female), fabricated snipers, compound bows, pump shotguns, tek rifles, tek grenade launchers and so on is pretty easy. It works the same way, just with different file names.
 
-
 ## Other
 
 - `experimental/` - untested cvars from the TEA OP ini (2025), all disabled
