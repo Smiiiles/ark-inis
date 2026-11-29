@@ -1,0 +1,68 @@
+# ARK inis
+
+My BaseDeviceProfiles.ini files for ARK: Survival Evolved PvP. Low graphics, high fps, better visibility. Originally shared on [Pastebin](https://pastebin.com/u/xSmiles).
+
+## Install
+
+Back up `ARK\Engine\Config\BaseDeviceProfiles.ini`, then replace it with the `BaseDeviceProfiles.ini` from one of the folders in `BaseDeviceProfiles/`. Every option is explained inside the files.
+
+`ConsoleVariables.ini` got patched out in January 2023. The old versions are in `ConsoleVariables-outdated/`.
+
+| Folder | Use | Updated |
+| --- | --- | --- |
+| `soft/default` | Normal bushes/leaves view distance | 2023-01-23 |
+| `soft/tek-heatvision` | Soft, working stalker/tek/snow owl vision | 2023-01-23 |
+| `soft/shadows` | Soft with shadows | 2023-01-23 |
+| `hard/default` | No bushes/leaves | 2023-01-23 |
+| `hard/no-watertops` | Hard, invisible water surface | 2023-01-23 |
+| `hard/no-trees-rocks` | Hard, invisible trees and rocks | 2023-01-23 |
+| `hard/no-watertops-trees-rocks` | Both | 2023-01-23 |
+| `hard/tek-heatvision` | Hard, working stalker/tek/snow owl vision | 2023-01-23 |
+| `hard/shadows` | Hard with shadows | 2023-01-23 |
+| `cinematics/default` | For recording | 2023-01-23 |
+| `cinematics/more-fps` | Recording, lower quality | 2023-01-23 |
+
+## Launch options
+
+Steam -> ARK -> Properties -> Launch Options:
+
+```
+-lowmemory -high -USEALLAVAILABLECORES -sm4 -novsync -malloc=system +r_waterforcereflectentities 0 +gfx_nvnUseLowLatency 1 -NOSPLASH -usecache -nomansky -PREFERREDPROCESSOR 16
+```
+
+Change 16 to your CPU's thread count. Remove `-sm4` for the shadows and cinematics inis.
+
+## Disable mouse smoothing
+
+In `ARK\Engine\Config\BaseInput.ini` set `bEnableMouseSmoothing=false`
+
+## Clear water surfaces
+
+In `ARK\ShooterGame\Content\PrimalEarth\Effects\Textures\Generic` delete:
+
+- `SoftEdgeGradient.uasset` (Island/Rag water)
+- `SoftEdgeGradient_Linear.uasset` (Center water)
+
+Scales with texture quality, High is best.
+
+## Bugged textures
+
+Deleting these gives dinos and the ground weird high-contrast textures, making enemies easier to spot. Close ARK first.
+
+Dinos and ground, delete all three. Ground only, delete just the first:
+
+- `Engine\Content\EngineMaterials\WeightMapPlaceholderTexture.uasset`
+- `Engine\Content\EngineResources\DefaultTexture.uasset`
+- `Engine\Content\EngineResources\DefaultTextureCube.uasset`
+
+Weapons: in `ShooterGame\Content\PrimalEarth`, open the weapon's folder (or its `Textures` subfolder) and delete the `_Colorize_d` and `_Colorize_m` files. Keep the scope texture if you want the scope pixelated.
+
+Tek shield: in `PrimalEarth\TekTier`, delete `T_TekShield_Colorize_d.uasset` and `T_TekShield_Colorize_m.uasset`.
+
+Tek suit: delete everything in `PrimalEarth\Human\Female\Outfits\Tek`, and everything in `Textures` and `Colorization` under `PrimalEarth\Human\Male\Outfits\Tek`.
+
+I found the texture tricks online years ago and don't remember the source.
+
+## Other
+
+- `experimental/` - untested cvars from other inis (TEA OP 2025, llbranco 2026), all disabled
