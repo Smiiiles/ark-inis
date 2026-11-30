@@ -1,8 +1,16 @@
-# ARK inis
+<h1 align="center">ARK inis</h1>
+
+<p align="center">
+  <a href="https://github.com/Smiiiles/ark-inis/releases/latest"><img src="https://img.shields.io/github/v/release/Smiiiles/ark-inis" alt="Latest release"></a>
+  <a href="https://github.com/Smiiiles/ark-inis/stargazers"><img src="https://img.shields.io/github/stars/Smiiiles/ark-inis" alt="GitHub stars"></a>
+  <a href="https://github.com/Smiiiles/ark-inis/commits/main"><img src="https://img.shields.io/github/last-commit/Smiiiles/ark-inis" alt="Last commit"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Smiiiles/ark-inis" alt="License"></a>
+  <a href="https://ko-fi.com/smiiles"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
+</p>
 
 Archive of my BaseDeviceProfiles.ini files for ARK: Survival Evolved PvP. Low graphics, high fps, better visibility. Originally shared and maintained at [Pastebin](https://pastebin.com/u/xSmiles) from 2020 to 2024.
 
-## Install
+## Installing it
 
 Back up `ARK\Engine\Config\BaseDeviceProfiles.ini`, then replace it with the `BaseDeviceProfiles.ini` from one of the folders in `BaseDeviceProfiles/`. Every option is explained inside the files.
 
@@ -69,6 +77,22 @@ Doing it for other items like flak (male and female), fabricated snipers, compou
 
 - `experimental/` - untested cvars from the TEA OP ini (2025), all disabled
 
+## A few notes
+
+- This is a side project, maintained when time allows. Bug reports and pull requests are welcome. If something breaks, say which ini you used, your GPU and what went wrong in game. That helps a lot when trying to reproduce it.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to get started. Everyone taking part in the project is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Support
+
+If it's useful to you, starring the repo or buying me a coffee on [Ko-fi](https://ko-fi.com/smiiles) helps keep it going.
+
+Questions, bugs or feature requests: open an [issue](https://github.com/Smiiiles/ark-inis/issues), or email [smiles.foil072@passinbox.com](mailto:smiles.foil072@passinbox.com).
+
 ## License
 
 [CC0 1.0](LICENSE), do whatever you want with them.
+
+README written with Claude Opus 5.5 (Medium).
