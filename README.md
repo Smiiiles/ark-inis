@@ -20,17 +20,17 @@ Works with the Windows version of ARK: Survival Evolved on Steam or Epic, includ
 
 | Folder | Use | Updated |
 | --- | --- | --- |
-| `soft/default` | Normal bushes/leaves view distance | 2023-01-23 |
-| `soft/tek-heatvision` | Soft, working stalker/tek/snow owl vision | 2023-01-23 |
-| `soft/shadows` | Soft with shadows | 2023-01-23 |
-| `hard/default` | No bushes/leaves | 2023-01-23 |
-| `hard/no-watertops` | Hard, invisible water surface | 2023-01-23 |
-| `hard/no-trees-rocks` | Hard, invisible trees and rocks | 2023-01-23 |
-| `hard/no-watertops-trees-rocks` | Both | 2023-01-23 |
-| `hard/tek-heatvision` | Hard, working stalker/tek/snow owl vision | 2023-01-23 |
-| `hard/shadows` | Hard with shadows | 2023-01-23 |
-| `cinematics/default` | For recording | 2023-01-23 |
-| `cinematics/more-fps` | Recording, lower quality | 2023-01-23 |
+| `soft/default` | Normal bushes/leaves view distance | 2024-09-03 |
+| `soft/tek-heatvision` | Soft, working stalker/tek/snow owl vision | 2024-09-03 |
+| `soft/shadows` | Soft with shadows | 2024-09-05 |
+| `hard/default` | No bushes/leaves | 2024-09-03 |
+| `hard/no-watertops` | Hard, invisible water surface | 2024-09-03 |
+| `hard/no-trees-rocks` | Hard, invisible trees and rocks | 2024-09-05 |
+| `hard/no-watertops-trees-rocks` | Both | 2024-09-05 |
+| `hard/tek-heatvision` | Hard, working stalker/tek/snow owl vision | 2024-09-05 |
+| `hard/shadows` | Hard with shadows | 2024-09-05 |
+| `cinematics/default` | For recording | 2024-09-07 |
+| `cinematics/more-fps` | Recording, lower quality | 2024-09-07 |
 
 ## Launch options
 
