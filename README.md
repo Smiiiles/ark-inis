@@ -77,9 +77,9 @@ Doing it for other items like flak (male and female), fabricated snipers, compou
 
 - `experimental/` - untested cvars from the TEA OP ini (2025), all disabled
 
-## A few notes
+## Notes
 
-- This is a side project, maintained when time allows. Bug reports and pull requests are welcome. If something breaks, say which ini you used, your GPU and what went wrong in game. That helps a lot when trying to reproduce it.
+- Built for my own setup and fixed when I have time. Issues and pull requests are welcome. If something breaks, say which ini you used, your GPU and what went wrong in game. That helps a lot when trying to reproduce it.
 
 ## Contributing
 
