@@ -27,3 +27,5 @@ If your change touches any of these, say so in the pull request and explain why 
 ## License
 
 By contributing, you agree that your contributions are licensed under the CC0 1.0 (public domain), the same as the rest of the project.
+
+If you contribute code or text you didn't write, say where it's from and make sure its license allows it.
