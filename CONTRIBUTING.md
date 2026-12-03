@@ -17,12 +17,7 @@ For larger changes or new features, open an issue first, so the idea and approac
 
 ## Review
 
-Every pull request is reviewed before merging. Changes get extra attention when they touch:
-
-- cvars that could be seen as cheating or get you banned on official servers
-- changes to the default ini files that everyone uses
-
-If your change touches any of these, say so in the pull request and explain why it's needed.
+Every pull request is reviewed before merging.
 
 ## License
 
