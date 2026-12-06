@@ -1,0 +1,12 @@
+`BaseDeviceProfiles-soft-default.ini`	Normal bushes/leaves view distance
+`BaseDeviceProfiles-soft-tek-heatvision.ini`	Soft, working stalker/tek/snow owl vision
+`BaseDeviceProfiles-soft-shadows.ini`	Soft with shadows
+`BaseDeviceProfiles-hard-default.ini`	No bushes/leaves
+`BaseDeviceProfiles-hard-no-watertops.ini`	Hard, invisible water surface
+`BaseDeviceProfiles-hard-no-trees-rocks.ini`	Hard, invisible trees and rocks
+`BaseDeviceProfiles-hard-no-watertops-trees-rocks.ini`	Both
+`BaseDeviceProfiles-hard-tek-heatvision.ini`	Hard, working stalker/tek/snow owl vision
+`BaseDeviceProfiles-hard-shadows.ini`	Hard with shadows
+`BaseDeviceProfiles-cinematics-default.ini`	For recording
+`BaseDeviceProfiles-cinematics-more-fps.ini`	Recording, lower quality
+Source code (zip, tar.gz)	The repo at this version, with the experimental file and README

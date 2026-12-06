@@ -11,7 +11,8 @@ Open an [issue](https://github.com/Smiiiles/ark-inis/issues). Describe what you 
 1. Fork the repo and branch off `main`.
 2. Make your change in the existing code style. Look at the surrounding code first so it fits in.
 3. Test the ini in game on the ARK version it's meant for and note your GPU and the fps or visual difference.
-4. Open a pull request that says what changed and how you tested it.
+4. If users will notice the change, add a line under `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md).
+5. Open a pull request that says what changed and how you tested it.
 
 For larger changes or new features, open an issue first, so the idea and approach can be discussed before you spend time on it.
 
